@@ -1,0 +1,87 @@
+/* app/globals.css */
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 4rem;
+}
+
+.hero {
+  margin-bottom: 2rem;
+}
+
+.hero-title {
+  font-size: 2.25rem;
+  margin: 0 0 0.35rem;
+}
+
+.hero-sub {
+  margin: 0;
+  opacity: 0.8;
+}
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 1.1rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.card-art {
+  display: grid;
+  place-items: center;
+  height: 150px;
+  font-size: 3rem;
+}
+
+.card-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding: 1rem;
+}
+
+.card-name {
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.card-tagline {
+  margin: 0;
+  font-size: 0.92rem;
+  opacity: 0.85;
+}
+
+.card-price {
+  margin-top: 0.4rem;
+  font-weight: 700;
+}
+
+.detail {
+  display: grid;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+
+.detail-art {
+  display: grid;
+  place-items: center;
+  min-height: 220px;
+  border-radius: 12px;
+  font-size: 4.5rem;
+}
